@@ -9,5 +9,34 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-181525-F09A-Cyclic-second-family-data-exist-in-every-dimension-d-2",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Fix an integer $d\\ge 2$ and index everything by $\\mathbb Z_d$ (addition mod $d$). Let $Q^k$ ($k\\in\\mathbb Z_d$) be the real $d\\times d$ matrix with $Q^k_{ij}=1$ if $j=i+k$ and $0$ otherwise. In $\\mathbb C^d\\otimes\\mathbb C^d$ with basis $|i,j\\rangle$ put $|\\overline q_m\\rangle=|m,m\\rangle$, $|q_{ij}\\rangle=\\sum_k Q^k_{ij}|k,k\\rangle$, $\\mu_{ij}=j-i$, $S_{ij}=1$, $N_m=\\#\\{(i,j):\\mu_{ij}=m\\}$, $|t_m\\rangle=d^{-1/2}\\sum_i|i,i+m\\rangle$ and $|s_m\\rangle=d^{-1/2}\\sum_i|i,m-i\\rangle$. The partial transpose on the second factor is $(|i,j\\rangle\\langle k,\\ell|)^{\\Gamma_{B'}}=|i,\\ell\\rangle\\langle k,j|$, extended linearly. Then: each $Q^k$ is orthogonal; $(\\overline q_m)_m$, $(t_m)_m$ and $(s_m)_m$ are orthonormal families; $q_{ij}=S_{ij}\\overline q_{\\mu_{ij}}$ for all $i,j$; $N_m=d$ for all $m$; $S_{ij}^2=d/N_{\\mu_{ij}}$; and $\\big(\\sum_m|s_m\\rangle\\langle s_m|\\big)^{\\Gamma_{B'}}=\\sum_m|t_m\\rangle\\langle t_m|$. These are the defining conditions of the second family of Pál et al. (Eqs. (52), (57)–(60), (63), (64)), as listed in the note.",
+          "title": "Cyclic second-family data exist in every dimension d ≥ 2",
+          "value": "Pál, Tóth, Bene and Vértesi constructed a second family of metrologically useful bound-entangled (PPT) states from orthogonal matrices and shield vectors, but gave examples only for $d=3$ and $d=2^n$, and wrote that they believe such states exist for all $d$. This result supplies explicit data in every dimension.\n\nThe proof checks each defining condition directly for cyclic shift matrices, using translation invariance in $\\mathbb Z_d$. The key step is the partial-transpose identity: transposing $\\sum_m|s_m\\rangle\\langle s_m|$ on the second factor turns the sum-indexed vectors $s_m$ into the difference-indexed vectors $t_m$. The identity is not a tautology, since replacing $s_m$ by $t_m$ on the left is generally wrong. The case $d=2$ is included, where $s_m=t_m$."
+        },
+        "zh": {
+          "statement": "固定整数 $d\\ge 2$,所有指标取自 $\\mathbb Z_d$(模 $d$ 加法)。令 $Q^k$($k\\in\\mathbb Z_d$)为实 $d\\times d$ 矩阵:当 $j=i+k$ 时 $Q^k_{ij}=1$,否则为 $0$。在以 $|i,j\\rangle$ 为基的 $\\mathbb C^d\\otimes\\mathbb C^d$ 中,令 $|\\overline q_m\\rangle=|m,m\\rangle$,$|q_{ij}\\rangle=\\sum_k Q^k_{ij}|k,k\\rangle$,$\\mu_{ij}=j-i$,$S_{ij}=1$,$N_m=\\#\\{(i,j):\\mu_{ij}=m\\}$,$|t_m\\rangle=d^{-1/2}\\sum_i|i,i+m\\rangle$,$|s_m\\rangle=d^{-1/2}\\sum_i|i,m-i\\rangle$。对第二个因子的部分转置为 $(|i,j\\rangle\\langle k,\\ell|)^{\\Gamma_{B'}}=|i,\\ell\\rangle\\langle k,j|$,并线性延拓。则:每个 $Q^k$ 是正交矩阵;$(\\overline q_m)_m$、$(t_m)_m$、$(s_m)_m$ 均为标准正交族;对所有 $i,j$ 有 $q_{ij}=S_{ij}\\overline q_{\\mu_{ij}}$;对所有 $m$ 有 $N_m=d$;$S_{ij}^2=d/N_{\\mu_{ij}}$;并且 $\\big(\\sum_m|s_m\\rangle\\langle s_m|\\big)^{\\Gamma_{B'}}=\\sum_m|t_m\\rangle\\langle t_m|$。这些就是 Pál 等人第二族的定义条件(式 (52)、(57)–(60)、(63)、(64)),如该笔记中所列。",
+          "title": "每个维数 d ≥ 2 都存在循环型第二族数据",
+          "value": "Pál、Tóth、Bene 和 Vértesi 利用正交矩阵与屏蔽向量构造了第二族具有计量用途的束缚纠缠(PPT)态,但只给出了 $d=3$ 与 $d=2^n$ 的例子,并写道他们相信此类态对所有 $d$ 都存在。本结果给出了每个维数下的显式数据。\n\n证明利用 $\\mathbb Z_d$ 中的平移不变性,对循环移位矩阵逐一直接验证各定义条件。关键一步是部分转置恒等式:对 $\\sum_m|s_m\\rangle\\langle s_m|$ 的第二个因子做转置,会把按和式指标的向量 $s_m$ 变成按差式指标的向量 $t_m$。该恒等式并非平凡,因为在左边把 $s_m$ 换成 $t_m$ 一般是错误的。$d=2$ 的情形也包含在内,此时 $s_m=t_m$。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 3139..3251 sha256 41241cf320286d96fa410cbae36a10b79e0ad99ac9604d2bd1c3687950a3f939; quote_2: bytes 3266..3485 sha256 65e6b6f1a59662fefbb6e1ead5d5393671329e632bc314e269058ba353d208b7; quote_3: bytes 3706..3776 sha256 2974926bda8cc520870db8a2ec4a8390556284396630fe20ea8fc2dfa9ce58cc; quote_4: bytes 3034..3100 sha256 ae6a89f5da4c9232121d50af8d5469c45170cd7115575194150fbddd67752bd1",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23970199\", \"current_version\": 2, \"doi\": \"10.5281/zenodo.23970200\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 16926, \"sha256\": \"15926c7d633ed88c4caa1e7c109ca12846c04d2a517b10e1a228f298c13f63cc\", \"url\": \"/api/v1/collected-papers/pal-toth-bene-vertesi-2021-second-family-all-dimensions/files/source?version=2\"}, \"work\": \"pal-toth-bene-vertesi-2021-second-family-all-dimensions\"}",
+        "revision": "cd5a25f0a7570ca4a36b490f21496849a4f945c1",
+        "sha256": "9590047fe49cfe4c72eab10eaa4513a4da3b8253acf0a954f1d4ca440ef94522"
+      },
+      "state": "preparing",
+      "target_digest": "af103bc8aca4c9c9ba044743118031ec4e8a683f2592a4e90183771889e0a759"
+    }
+  }
 }

@@ -24,6 +24,30 @@
           "value": "Pál、Tóth、Bene 和 Vértesi 利用正交矩阵与屏蔽向量构造了第二族具有计量用途的束缚纠缠(PPT)态,但只给出了 $d=3$ 与 $d=2^n$ 的例子,并写道他们相信此类态对所有 $d$ 都存在。本结果给出了每个维数下的显式数据。\n\n证明利用 $\\mathbb Z_d$ 中的平移不变性,对循环移位矩阵逐一直接验证各定义条件。关键一步是部分转置恒等式:对 $\\sum_m|s_m\\rangle\\langle s_m|$ 的第二个因子做转置,会把按和式指标的向量 $s_m$ 变成按差式指标的向量 $t_m$。该恒等式并非平凡,因为在左边把 $s_m$ 换成 $t_m$ 一般是错误的。$d=2$ 的情形也包含在内,此时 $s_m=t_m$。"
         }
       },
+      "review": {
+        "boundary_cases": "$d=2$ is included (then $s_m=t_m$ since $-i=i$ in $\\mathbb Z_2$). $d=0,1$ are excluded.",
+        "correspondence": {
+          "conclusion": "The listed data satisfy all the conditions: orthogonality of each $Q^k$, orthonormality of $\\overline q_m$, $t_m$ and $s_m$, the factorization, $N_m=d$, the multiplicity equation, and the partial-transpose identity $(\\sum_m|s_m\\rangle\\langle s_m|)^{\\Gamma_{B'}}=\\sum_m|t_m\\rangle\\langle t_m|$.",
+          "correspondence": "All data are transcribed literally: `sf_Q k i j = if j = i + k`, `sf_qbar m = |m,m⟩`, `sf_t m = d^{-1/2} Σ_i |i,i+m⟩`, `sf_s m = d^{-1/2} Σ_i |i,m-i⟩`, μ = j - i, S = 1, and N_m as the fibre size from the proof, all over `ZMod d` with `2 ≤ d`. `sf_ptB M x y = M (x.1, y.2) (y.1, x.2)` is exactly the source rule (|i,j⟩⟨k,ℓ|)^Γ = |i,ℓ⟩⟨k,j|, and the final conjunct is the displayed identity (Σ|s_m⟩⟨s_m|)^Γ = Σ|t_m⟩⟨t_m|. The added orthonormality of t_m is stated in the proof, so it is not an extra claim. The key-label sentence is a bookkeeping convention with no separate mathematical content.",
+          "definitions": "All indices lie in $\\mathbb Z_d$ (addition mod $d$). $Q^k$ ($k\\in\\mathbb Z_d$) is the real $d\\times d$ matrix $Q^k_{ij}=1$ if $j=i+k$, else $0$. In $\\mathbb C^d\\otimes\\mathbb C^d$ with basis $|i,j\\rangle$: $|\\overline q_m\\rangle=|m,m\\rangle$; $|q_{ij}\\rangle=\\sum_k Q^k_{ij}|k,k\\rangle$ (proof of Theorem 1); $\\mu_{ij}=j-i$; $S_{ij}=1$; $N_m=\\#\\{(i,j):\\mu_{ij}=m\\}$; $|t_m\\rangle=d^{-1/2}\\sum_i|i,i+m\\rangle$; $|s_m\\rangle=d^{-1/2}\\sum_i|i,m-i\\rangle$. Partial transpose on the second factor: $(|i,j\\rangle\\langle k,\\ell|)^{\\Gamma_{B'}}=|i,\\ell\\rangle\\langle k,j|$, extended linearly. The 'defining conditions' Eqs. (52),(57)-(60),(63),(64) of Pál et al. are, as listed in the note's verification paragraph: orthogonal $Q^k$, orthonormal $\\overline q_m$, factorization $q_{ij}=S_{ij}\\overline q_{\\mu_{ij}}$, the multiplicity equation $S_{ij}^2=d/N_{\\mu_{ij}}$, $t_m$ as in Eq. (63), orthonormal shield vectors $s_m$, and the shield partial-transpose identity.",
+          "hypotheses": "Only $d\\ge2$ an integer.",
+          "reviewer": "site-review-n_Vd4fwiPV5NAcYsdW9qKiLrubwoVT204uO3Nd9Fq0s",
+          "scope": "Original curated target direct-818e7fd7db9e7256a229c145 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Fix an integer $d\\ge 2$ and index everything by $\\mathbb Z_d$ (addition mod $d$). Let $Q^k$ ($k\\in\\mathbb Z_d$) be the real $d\\times d$ matrix with $Q^k_{ij}=1$ if $j=i+k$ and $0$ otherwise. In $\\mathbb C^d\\otimes\\mathbb C^d$ with basis $|i,j\\rangle$ put $|\\overline q_m\\rangle=|m,m\\rangle$, $|q_{ij}\\rangle=\\sum_k Q^k_{ij}|k,k\\rangle$, $\\mu_{ij}=j-i$, $S_{ij}=1$, $N_m=\\#\\{(i,j):\\mu_{ij}=m\\}$, $|t_m\\rangle=d^{-1/2}\\sum_i|i,i+m\\rangle$ and $|s_m\\rangle=d^{-1/2}\\sum_i|i,m-i\\rangle$. The partial transpose on the second factor is $(|i,j\\rangle\\langle k,\\ell|)^{\\Gamma_{B'}}=|i,\\ell\\rangle\\langle k,j|$, extended linearly. Then: each $Q^k$ is orthogonal; $(\\overline q_m)_m$, $(t_m)_m$ and $(s_m)_m$ are orthonormal families; $q_{ij}=S_{ij}\\overline q_{\\mu_{ij}}$ for all $i,j$; $N_m=d$ for all $m$; $S_{ij}^2=d/N_{\\mu_{ij}}$; and $\\big(\\sum_m|s_m\\rangle\\langle s_m|\\big)^{\\Gamma_{B'}}=\\sum_m|t_m\\rangle\\langle t_m|$. These are the defining conditions of the second family of Pál et al. (Eqs. (52), (57)–(60), (63), (64)), as listed in the note."
+        },
+        "dependencies": "The defining conditions Eqs. (51)-(64) of Pál et al. 2021; elementary facts about translations in $\\mathbb Z_d$.",
+        "domains": "$d\\in\\mathbb N$, $d\\geq2$; $i,j,k,m\\in\\mathbb Z_d$; vectors in $\\mathbb C^{\\mathbb Z_d\\times\\mathbb Z_d}$; $Q^k$ real matrices.",
+        "evidence": {
+          "audit_sha256": "c94ce9e5c9b53009068835b39efb9102fd3b3bc473ce106e2a84ca0e5b6b48f5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b833fa8c7de1969f35e5b5a09420f0b8788dc28a768e60d37b2f50f8f819e01a"
+        },
+        "nonvacuity": "The only hypothesis is $d\\ge2$, satisfied e.g. by $d=3$; the conclusion is a nontrivial matrix identity (the note remarks that replacing $s_m$ by $t_m$ on the left is generally incorrect, so the identity is not tautological).",
+        "preparer": "site-publication-cd5a25f0a7570ca4a36b490f21496849a4f945c1",
+        "reviewer": "site-review-n_Vd4fwiPV5NAcYsdW9qKiLrubwoVT204uO3Nd9Fq0s",
+        "source_sha256": "9590047fe49cfe4c72eab10eaa4513a4da3b8253acf0a954f1d4ca440ef94522",
+        "target_digest": "af103bc8aca4c9c9ba044743118031ec4e8a683f2592a4e90183771889e0a759"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "cd5a25f0a7570ca4a36b490f21496849a4f945c1",
         "sha256": "9590047fe49cfe4c72eab10eaa4513a4da3b8253acf0a954f1d4ca440ef94522"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "af103bc8aca4c9c9ba044743118031ec4e8a683f2592a4e90183771889e0a759"
     }
   }
